@@ -7,7 +7,7 @@ window.CONFIG = {
 
   // URL do App da Web do Google Apps Script que grava os inscritos na planilha
   // (termina em /exec). Veja pagina/LEIA-ME.md.
-  urlPlanilha: "",
+  urlPlanilha: "https://script.google.com/macros/s/AKfycbwSpHtUd0Z82o60EB0ufYmHNpKGPZdioehzIwW839FuONY-buXDDuvkM5gA8bJqnlEV/exec",
 
   // Link do Canal do WhatsApp. Vazio = o botão não aparece.
   canalWhatsapp: ""
