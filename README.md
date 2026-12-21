@@ -1,5 +1,3 @@
-# Intelectoverso: página do videobook grátis
+# Endereço antigo
 
-No ar em https://contatokaikyjunior-arch.github.io
-
-Cópia publicada da pasta `pagina/` do repositório principal (privado), onde ficam as instruções e o script da planilha. Para trocar o vídeo ou a planilha, edite `config.js`.
+Redireciona para https://intelectoverso.github.io (repositório intelectoverso/intelectoverso.github.io).
