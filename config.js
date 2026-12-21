@@ -3,7 +3,7 @@
 window.CONFIG = {
   // Link do videobook no YouTube (não listado). Aceita qualquer formato de link:
   // https://youtu.be/XXXX, https://www.youtube.com/watch?v=XXXX ou só o código XXXX.
-  videoYoutube: "",
+  videoYoutube: "https://youtu.be/pXfF9bw7tO4",
 
   // URL do App da Web do Google Apps Script que grava os inscritos na planilha
   // (termina em /exec). Veja pagina/LEIA-ME.md.
